@@ -1,0 +1,11 @@
+# Other
+.Rproj.user/
+*.Rproj
+.Rhistory
+.RDataTmp
+.Renviron
+.RData
+*.rds
+*.fcs
+*.csv
+local_data
